@@ -10,12 +10,16 @@ One English page. The headline is “Commercial counsel for high-tech companies.
 
 Public services, in `content/copy.ts`:
 
-1. **Outside counsel.** A part-time seat for a startup that is not hiring a lawyer full time.
-2. **Commercial contracts.** One customer, vendor, SaaS, NDA, or partnership draft. Hiring papers (offer, contractor, confidentiality, IP assignment) can share that scope.
+1. **Legal counsel.** A part-time seat for a startup that is not hiring a lawyer full time.
+2. **Contracts and IP.** Drafting, negotiation, review, and redlines, including ownership, licensing, and assignment.
 3. **Fundraising documents.** A SAFE, a convertible, or other early-round papers.
-4. **AI procurement.** A company buying an AI tool.
+4. **AI contracts.** Buying AI tools, or putting AI into the company’s own agreements.
 
-Cut from the public page so it stays short and speaks to companies: employee-side offer review (it conflicts with acting for the company), the Israel–Netherlands setup as its own offer, the insights notes, and the longer secondary menu. Dutch law is still a referral. She is not called a Dutch advocaat. Rental review and talent acquisition stay off the page.
+The intro states six years of legal experience, as confirmed by Adam. That sits next to the timeline, which runs from early 2021. The page does not say she is admitted in the Netherlands, and it does not discuss Dutch courts.
+
+Under the services, one secondary sentence says she also reviews contracts for individuals, such as employment and freelance agreements. Conflict checks stay off the page.
+
+Cut from the public page so it stays short and speaks to companies: employee-side offer review (it conflicts with acting for the company), the Israel–Netherlands setup as its own offer, the insights notes, and the longer secondary menu. Rental review and talent acquisition stay off the page.
 
 The earlier menu led with AI procurement, then employee-side offer review, commercial redlines, and fractional counsel. Outside counsel is now first, because the page is about being counsel for startups. AI stays, as one service.
 
@@ -27,9 +31,9 @@ Personal brand under her own name, not a firm. Cyber in-house work and Herzog’
 
 Israel Bar advertising rules (2001) allow practice areas, languages, and Bar membership. The site must not state professional fees, discounts, or amounts. It must not use superlatives or guarantees, testimonials, client names or logos without written consent, pop-ups, or third-party ad banners.
 
-The footer says Jael advises on Israeli law, is not admitted as a Dutch advocaat, and that the site is general information and not legal advice.
+The footer says Jael advises on Israeli law and that the site is general information and not legal advice. Do not add a Dutch-admission disclaimer, and do not claim admission in the Netherlands. Do not use “specialist” or “expert”.
 
-Reading the site does not create a retainer. Contact is a link out (scheduler, WhatsApp, or email) once those are filled in. Nothing is stored on the site.
+Reading the site does not create a retainer. Contact is email and WhatsApp. Nothing is stored on the site.
 
 Employer names are biography only. They are easy to remove. Publishing a practice site depends on outside-work clearance from her current employer.
 
@@ -55,7 +59,7 @@ Cum laude on the LL.M. was only a LinkedIn snippet in the research plan. It is n
 - Palo Alto Networks outside-work clearance, conflicts, and whether the current employer stays in the public bio.
 - A commissioned portrait. The hero is a monogram until `portraitSrc` is set. No generated headshot.
 - Domain. The build defaults to `https://adamjankelow.github.io/jael-legal/`. A custom domain is a `BASE_PATH=/` change. See the README.
-- Public email, WhatsApp number, and scheduler URL. TODOs in `content/contact.ts`. Empty values render as “will be added,” not as dead links.
+- Public email is jaelbtahan@gmail.com and WhatsApp is +972 58-770-6324, in `content/contact.ts`. There is no scheduler.
 - Confirm cum laude before anyone adds it.
 - Do not add talent-acquisition claims unless she confirms them.
 - Insurance cover, osek registration, and Bar questions about practising while abroad are for her own advisers. They are not website copy.

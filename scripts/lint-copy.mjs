@@ -21,6 +21,10 @@ const patterns = [
   { re: /\bunmatched\b/i, msg: "unmatched" },
   { re: /\bstarting from\b/i, msg: "starting from" },
   { re: /\bfree consultation\b/i, msg: "free consultation" },
+  { re: /\bexperts?\b/i, msg: "expert" },
+  { re: /\bspecialists?\b/i, msg: "specialist" },
+  { re: /\bspeciali[sz]es?\b/i, msg: "specialise" },
+  { re: /\badvocaat\b/i, msg: "advocaat" },
 ];
 
 function filesIn(dir) {

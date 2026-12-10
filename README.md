@@ -26,10 +26,10 @@ npm run preview
 | File | What to edit |
 | --- | --- |
 | `content/copy.ts` | All public sentences. |
-| `content/contact.ts` | Email, WhatsApp, scheduler. Empty strings are intentional TODOs. |
+| `content/contact.ts` | Email and WhatsApp. |
 | `content/facts.ts` | Timeline, education, Bar admission year, portrait path. |
 
-To publish a real portrait, add `public/portrait.jpg` and set `portraitSrc` in `content/facts.ts` to `"/portrait.jpg"`. Leave it `null` until then. Do not use a generated face.
+The portrait is `public/portrait.jpg`. Replace that file and keep `portraitSrc` pointed at it. Do not use a generated face.
 
 Employer names are only in the experience list. Remove an entry in `content/facts.ts` and the matching role in `content/copy.ts` if clearance requires it.
 
@@ -49,4 +49,4 @@ In the workflow build step, set `SITE_URL` to `https://your-domain` and `BASE_PA
 
 ## What the site does not say
 
-No prices, discounts, or amounts. No superlatives, no guarantees, no testimonials, no client logos. The footer states that Jael advises on Israeli law, is not a Dutch advocaat, and that the site is general information rather than legal advice. `npm run check` rejects a short list of those phrases under `content/` and `src/`.
+No prices, discounts, or amounts. No superlatives, no guarantees, no testimonials, no client logos. The footer states that Jael advises on Israeli law and that the site is general information rather than legal advice. Do not describe her as admitted in the Netherlands, and do not use “specialist” or “expert”. `npm run check` rejects a short list of those phrases under `content/` and `src/`.
