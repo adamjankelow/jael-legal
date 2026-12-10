@@ -1,0 +1,16 @@
+---
+import Base from "../layouts/Base.astro";
+import { copy } from "../../content/copy";
+
+const page = copy.privacy;
+---
+
+<Base title={`${page.title} — Jael Tahan`} description={page.description} path="privacy">
+  <article class="privacy wrap">
+    <h1>{page.title}</h1>
+    <p class="meta">{page.updatedLabel} {page.updated}</p>
+    <div class="prose">
+      {page.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+  </article>
+</Base>

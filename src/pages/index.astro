@@ -1,35 +1,191 @@
 ---
-const target = `${import.meta.env.BASE_URL}en/`;
-const canonical = new URL(target, Astro.site ?? "https://adamjankelow.github.io").href;
+import Base from "../layouts/Base.astro";
+import Portrait from "../components/Portrait.astro";
+import { copy } from "../../content/copy";
+import { facts } from "../../content/facts";
+import { contactLinks } from "../../content/contact";
+import { formatRange } from "../lib/dates";
+import { withBase } from "../lib/paths";
+
+const links = contactLinks();
+const origin = Astro.site ?? new URL("https://adamjankelow.github.io");
+const canonical = new URL(withBase(), origin).href;
+const barLine =
+  facts.barAdmissionYear == null
+    ? copy.experience.barYearPending
+    : copy.experience.barYearKnown.replaceAll("{year}", String(facts.barAdmissionYear));
+
+const ld = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: facts.name,
+  jobTitle: "Lawyer",
+  url: canonical,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Tel Aviv",
+    addressCountry: "IL",
+  },
+  knowsLanguage: ["English", "Hebrew", "Dutch"],
+  sameAs: [facts.linkedin],
+  description: copy.meta.description,
+}).replace(/</g, "\\u003c");
 ---
 
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex" />
-    <title>Jael Tahan</title>
-    <link rel="canonical" href={canonical} />
-    <meta http-equiv="refresh" content={`0;url=${target}`} />
-    <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
-    <style>
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        background: #f7f5f1;
-        color: #12141a;
-        font-family: Palatino, "Palatino Linotype", Georgia, serif;
+<Base title={copy.meta.title} description={copy.meta.description}>
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">{copy.hero.eyebrow}</p>
+      <h1>{copy.hero.title}</h1>
+      <hr class="rule" />
+      <p class="lede">{copy.hero.lede}</p>
+      <p class="quiet">{copy.hero.languages}</p>
+      <a class="button" href="#contact">{copy.hero.cta}</a>
+    </div>
+    <Portrait caption={copy.portrait.caption} alt={copy.portrait.alt} />
+  </section>
+
+  <section class="section wrap split" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">{copy.who.title}</h2>
+    <div class="prose">
+      {copy.who.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+  </section>
+
+  <section class="section wrap" id="work" aria-labelledby="work-title">
+    <h2 id="work-title">{copy.services.title}</h2>
+    <p class="section-intro">{copy.services.lede}</p>
+    <ol class="services">
+      {
+        copy.services.items.map((item, index) => (
+          <li id={item.id}>
+            <span class="index">{String(index + 1).padStart(2, "0")}</span>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </li>
+        ))
       }
-      a {
-        color: #1b3a4b;
-        font-size: 1.5rem;
+    </ol>
+  </section>
+
+  <section class="section wrap" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">{copy.how.title}</h2>
+    <ol class="steps">
+      {
+        copy.how.steps.map((step, index) => (
+          <li>
+            <span class="index">{String(index + 1).padStart(2, "0")}</span>
+            <p>{step}</p>
+          </li>
+        ))
       }
-    </style>
-  </head>
-  <body>
-    <p><a href={target}>Jael Tahan</a></p>
-  </body>
-</html>
+    </ol>
+  </section>
+
+  <section class="section wrap" id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title">{copy.experience.title}</h2>
+    <ol class="timeline">
+      {
+        facts.timeline.map((item) => (
+          <li>
+            <p class="when">{formatRange(item.start, item.end, copy.experience.present)}</p>
+            <div>
+              <p class="role">{copy.experience.roles[item.id as keyof typeof copy.experience.roles]}</p>
+              <p class="org">{item.org}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+    <h3 class="subhead">{copy.experience.educationTitle}</h3>
+    <ol class="edu">
+      {
+        facts.education.map((item) => (
+          <li>
+            <p class="when">{item.years}</p>
+            <div>
+              <p class="role">{item.credential}</p>
+              <p class="org">{item.org}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+    <h3 class="subhead">{copy.experience.writingTitle}</h3>
+    <p class="note">
+      {copy.experience.publicationBefore}
+      <a href={facts.publication.url} rel="noopener noreferrer" target="_blank">
+        {copy.experience.publicationLink}
+        <span class="visually-hidden"> ({copy.contact.newTab})</span>
+      </a>
+      {copy.experience.publicationAfter}
+      {" "}
+      <a href={facts.linkedin} rel="me noopener noreferrer" target="_blank">
+        LinkedIn
+        <span class="visually-hidden"> ({copy.contact.newTab})</span>
+      </a>
+    </p>
+    <p class="bar-line">{barLine}</p>
+  </section>
+
+  <section class="section wrap" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">{copy.contact.title}</h2>
+    <p class="section-intro">{copy.contact.lede}</p>
+    <ul class="channels">
+      <li>
+        {
+          links.calendly ? (
+            <a href={links.calendly} rel="noopener noreferrer" target="_blank">
+              <span class="channel-label">{copy.contact.schedule}</span>
+              <span class="channel-detail">
+                {copy.contact.scheduleReady}
+                <span class="visually-hidden"> ({copy.contact.newTab})</span>
+              </span>
+            </a>
+          ) : (
+            <div class="channel">
+              <span class="channel-label">{copy.contact.schedule}</span>
+              <span class="channel-detail">{copy.contact.scheduleMissing}</span>
+            </div>
+          )
+        }
+      </li>
+      <li>
+        {
+          links.whatsappHref ? (
+            <a href={links.whatsappHref} rel="noopener noreferrer" target="_blank">
+              <span class="channel-label">{copy.contact.whatsapp}</span>
+              <span class="channel-detail">
+                +{links.whatsapp}
+                <span class="visually-hidden"> ({copy.contact.newTab})</span>
+              </span>
+            </a>
+          ) : (
+            <div class="channel">
+              <span class="channel-label">{copy.contact.whatsapp}</span>
+              <span class="channel-detail">{copy.contact.whatsappMissing}</span>
+            </div>
+          )
+        }
+      </li>
+      <li>
+        {
+          links.mailto ? (
+            <a href={links.mailto}>
+              <span class="channel-label">{copy.contact.email}</span>
+              <span class="channel-detail">{links.email}</span>
+            </a>
+          ) : (
+            <div class="channel">
+              <span class="channel-label">{copy.contact.email}</span>
+              <span class="channel-detail">{copy.contact.emailMissing}</span>
+            </div>
+          )
+        }
+      </li>
+    </ul>
+    <p class="aside">{copy.contact.timezone}</p>
+    <p class="aside">{copy.contact.noForm}</p>
+  </section>
+  <script type="application/ld+json" set:html={ld} />
+</Base>
