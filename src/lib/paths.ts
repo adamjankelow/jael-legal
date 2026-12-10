@@ -5,3 +5,9 @@ export function withBase(path = ""): string {
   if (!clean) return base;
   return `${base}${clean}/`;
 }
+
+/** File in `public/`, without a trailing slash. */
+export function asset(path: string): string {
+  const base = import.meta.env.BASE_URL;
+  return `${base}${path.replace(/^\//, "")}`;
+}

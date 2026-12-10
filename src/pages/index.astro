@@ -40,9 +40,15 @@ const ld = JSON.stringify({
       <hr class="rule" />
       <p class="lede">{copy.hero.lede}</p>
       <p class="quiet">{copy.hero.languages}</p>
-      <a class="button" href="#contact">{copy.hero.cta}</a>
+      <div class="cta-pair">
+        <a class="button" href={links.mailto}>{copy.nav.email}</a>
+        <a class="button button-line" href={links.whatsappHref} rel="noopener noreferrer" target="_blank">
+          {copy.nav.whatsapp}
+          <span class="visually-hidden"> ({copy.contact.newTab})</span>
+        </a>
+      </div>
     </div>
-    <Portrait caption={copy.portrait.caption} alt={copy.portrait.alt} />
+    <Portrait alt={copy.portrait.alt} />
   </section>
 
   <section class="section wrap split" id="about" aria-labelledby="about-title">
@@ -66,6 +72,7 @@ const ld = JSON.stringify({
         ))
       }
     </ol>
+    <p class="also">{copy.services.also}</p>
   </section>
 
   <section class="section wrap" id="how" aria-labelledby="how-title">
@@ -131,59 +138,19 @@ const ld = JSON.stringify({
   <section class="section wrap" id="contact" aria-labelledby="contact-title">
     <h2 id="contact-title">{copy.contact.title}</h2>
     <p class="section-intro">{copy.contact.lede}</p>
-    <ul class="channels">
-      <li>
-        {
-          links.calendly ? (
-            <a href={links.calendly} rel="noopener noreferrer" target="_blank">
-              <span class="channel-label">{copy.contact.schedule}</span>
-              <span class="channel-detail">
-                {copy.contact.scheduleReady}
-                <span class="visually-hidden"> ({copy.contact.newTab})</span>
-              </span>
-            </a>
-          ) : (
-            <div class="channel">
-              <span class="channel-label">{copy.contact.schedule}</span>
-              <span class="channel-detail">{copy.contact.scheduleMissing}</span>
-            </div>
-          )
-        }
-      </li>
-      <li>
-        {
-          links.whatsappHref ? (
-            <a href={links.whatsappHref} rel="noopener noreferrer" target="_blank">
-              <span class="channel-label">{copy.contact.whatsapp}</span>
-              <span class="channel-detail">
-                +{links.whatsapp}
-                <span class="visually-hidden"> ({copy.contact.newTab})</span>
-              </span>
-            </a>
-          ) : (
-            <div class="channel">
-              <span class="channel-label">{copy.contact.whatsapp}</span>
-              <span class="channel-detail">{copy.contact.whatsappMissing}</span>
-            </div>
-          )
-        }
-      </li>
-      <li>
-        {
-          links.mailto ? (
-            <a href={links.mailto}>
-              <span class="channel-label">{copy.contact.email}</span>
-              <span class="channel-detail">{links.email}</span>
-            </a>
-          ) : (
-            <div class="channel">
-              <span class="channel-label">{copy.contact.email}</span>
-              <span class="channel-detail">{copy.contact.emailMissing}</span>
-            </div>
-          )
-        }
-      </li>
-    </ul>
+    <div class="contact-pair">
+      <a href={links.mailto}>
+        <span class="channel-label">{copy.nav.email}</span>
+        <span class="channel-detail">{links.email}</span>
+      </a>
+      <a href={links.whatsappHref} rel="noopener noreferrer" target="_blank">
+        <span class="channel-label">{copy.nav.whatsapp}</span>
+        <span class="channel-detail">
+          {links.whatsappDisplay}
+          <span class="visually-hidden"> ({copy.contact.newTab})</span>
+        </span>
+      </a>
+    </div>
     <p class="aside">{copy.contact.timezone}</p>
     <p class="aside">{copy.contact.noForm}</p>
   </section>

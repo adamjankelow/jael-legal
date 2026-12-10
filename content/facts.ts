@@ -3,8 +3,7 @@
  * Public sentences live in content/copy.ts.
  *
  * TODO: confirm the Israel Bar admission year. null keeps the placeholder line.
- * TODO: portrait — place a real photograph at public/portrait.jpg and set
- * portraitSrc to "/portrait.jpg". Do not use a generated face.
+ * The portrait is public/portrait.jpg, cropped from a photograph Jael supplied.
  */
 
 export type YearMonth = { y: number; m: number };
@@ -24,8 +23,7 @@ export const facts = {
   linkedin: "https://www.linkedin.com/in/jael-tahan-2707951b4",
   /** TODO: confirm with Jael. */
   barAdmissionYear: null as number | null,
-  /** TODO: real photograph only. null shows the monogram placeholder. */
-  portraitSrc: null as string | null,
+  portraitSrc: "/portrait.jpg",
   /** Starter notes and the privacy notice share this date. */
   published: "2026-11-06",
   publication: {
