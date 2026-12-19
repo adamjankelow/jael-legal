@@ -1,10 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
 import { copy } from "../../content/copy";
+import { facts } from "../../content/facts";
 import { withBase } from "../lib/paths";
 ---
 
-<Base title={`${copy.notFound.title} — Jael Tahan`} description={copy.notFound.lede} indexable={false}>
+<Base title={`${copy.notFound.title} — ${facts.brand}`} description={copy.notFound.lede} indexable={false}>
   <header class="page-head wrap">
     <h1>{copy.notFound.title}</h1>
     <p class="lede">{copy.notFound.lede}</p>

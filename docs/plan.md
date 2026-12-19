@@ -59,7 +59,7 @@ Cum laude on the LL.M. was only a LinkedIn snippet in the research plan. It is n
 - Palo Alto Networks outside-work clearance, conflicts, and whether the current employer stays in the public bio.
 - A commissioned portrait. The hero is a monogram until `portraitSrc` is set. No generated headshot.
 - Domain. The build defaults to `https://adamjankelow.github.io/jael-legal/`. A custom domain is a `BASE_PATH=/` change. See the README.
-- Public email is jaelbtahan@gmail.com and WhatsApp is +972 58-770-6324, in `content/contact.ts`. There is no scheduler.
+- Public email is office.tahanlegal@gmail.com and WhatsApp is +972 58-770-6324, in `content/contact.ts`. There is no scheduler.
 - Confirm cum laude before anyone adds it.
 - Do not add talent-acquisition claims unless she confirms them.
 - Insurance cover, osek registration, and Bar questions about practising while abroad are for her own advisers. They are not website copy.

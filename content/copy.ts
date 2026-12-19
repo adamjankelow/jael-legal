@@ -6,7 +6,7 @@
 
 export const copy = {
   meta: {
-    title: "Jael Tahan — Commercial counsel for high-tech companies",
+    title: "Tahan Legal — Commercial counsel for high-tech companies",
     description:
       "Israeli lawyer in Tel Aviv. Her work centres on cybersecurity, AI and technology startups. Works in English, Hebrew, and Dutch.",
   },
@@ -101,7 +101,7 @@ export const copy = {
   },
   privacy: {
     title: "Privacy notice",
-    description: "Privacy notice for the website of Jael Tahan. A static site, with no stored forms and no analytics cookies.",
+    description: "Privacy notice for the Tahan Legal website. A static site, with no stored forms and no analytics cookies.",
     updatedLabel: "Updated",
     updated: "10 December 2026",
     paragraphs: [
@@ -110,7 +110,7 @@ export const copy = {
       "This version does not use advertising trackers and does not set analytics cookies. It does not sell personal data.",
       "Email and WhatsApp are run by their own providers. If you use them, that provider receives what you send, and Jael receives it so she can reply.",
       "GitHub Pages may record technical data, such as an IP address, under GitHub’s own terms. Messages are kept as needed to answer them and, if an engagement follows, for professional record-keeping.",
-      "A question about this notice can be sent to jaelbtahan@gmail.com. If this notice changes, the date above will change.",
+      "A question about this notice can be sent to office.tahanlegal@gmail.com. If this notice changes, the date above will change.",
     ],
   },
   notFound: {

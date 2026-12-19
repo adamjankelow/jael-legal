@@ -299,8 +299,12 @@ main:focus {
 }
 
 .portrait {
-  margin: 0;
+  margin: 0 auto;
   width: min(16.5rem, 78%);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #c5ced6;
 }
 
 .portrait-frame {
@@ -331,10 +335,12 @@ main:focus {
 
 .portrait img {
   display: block;
-  width: 100%;
-  aspect-ratio: 4 / 5;
+  /* Source photo is 960×1200; her face sits left of centre, so crop the right edge. */
+  width: 111.63%;
+  height: 111.63%;
+  max-width: none;
   object-fit: cover;
-  border: 1px solid var(--line);
+  object-position: 0% 0%;
 }
 
 .portrait figcaption {
@@ -656,6 +662,7 @@ main:focus {
 
   .portrait {
     width: 100%;
+    margin-inline: 0;
     margin-bottom: 0.25rem;
   }
 }

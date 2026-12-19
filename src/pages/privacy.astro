@@ -1,11 +1,12 @@
 ---
 import Base from "../layouts/Base.astro";
 import { copy } from "../../content/copy";
+import { facts } from "../../content/facts";
 
 const page = copy.privacy;
 ---
 
-<Base title={`${page.title} — Jael Tahan`} description={page.description} path="privacy">
+<Base title={`${page.title} — ${facts.brand}`} description={page.description} path="privacy">
   <article class="privacy wrap">
     <h1>{page.title}</h1>
     <p class="meta">{page.updatedLabel} {page.updated}</p>

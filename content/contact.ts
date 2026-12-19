@@ -3,7 +3,7 @@
  * Email is first. WhatsApp is second. There is no scheduler.
  */
 export const contact = {
-  email: "jaelbtahan@gmail.com",
+  email: "office.tahanlegal@gmail.com",
   /** Digits only, country code, no plus. */
   whatsapp: "972587706324",
   whatsappDisplay: "+972 58-770-6324",

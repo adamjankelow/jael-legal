@@ -18,6 +18,7 @@ export interface TimelineItem {
 
 export const facts = {
   name: "Jael Tahan",
+  brand: "Tahan Legal",
   nameHe: "יעל טהן",
   cityEn: "Tel Aviv",
   linkedin: "https://www.linkedin.com/in/jael-tahan-2707951b4",
