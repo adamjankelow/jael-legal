@@ -81,7 +81,8 @@ const ld = JSON.stringify({
         copy.how.steps.map((step, index) => (
           <li>
             <span class="index">{String(index + 1).padStart(2, "0")}</span>
-            <p>{step}</p>
+            <h3>{step.title}</h3>
+            <p>{step.text}</p>
           </li>
         ))
       }

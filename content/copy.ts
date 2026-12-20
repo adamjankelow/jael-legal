@@ -18,7 +18,7 @@ export const copy = {
     whatsapp: "WhatsApp",
   },
   hero: {
-    eyebrow: "Tel Aviv · Israel Bar",
+    eyebrow: "Remote · Israel Bar",
     title: "Commercial counsel for high-tech companies.",
     lede: "Jael Tahan works on a retainer, handling vendor and customer contracts and the questions that come up around them. A company gets steady commercial support without hiring a lawyer full time.",
     languages: "Works in English, Hebrew, and Dutch.",
@@ -28,7 +28,7 @@ export const copy = {
     paragraphs: [
       "Growing tech companies deal with commercial contracts all the time: a vendor agreement to review, a customer deal to close, a draft that should be checked before it goes out. A retainer gives you one lawyer for that work, with the scope agreed before it starts.",
       "Jael practised commercial law at Herzog Fox & Neeman, then worked in-house at CyberArk and Palo Alto Networks.",
-      "The work is remote, from Tel Aviv. She is admitted in Israel.",
+      "The work is remote. She is admitted in Israel.",
     ],
   },
   services: {
@@ -55,9 +55,22 @@ export const copy = {
   how: {
     title: "How it works",
     steps: [
-      "Email or WhatsApp with the document, or a short description of it.",
-      "Jael replies on whether she can act, and on what the work includes. If she cannot act, she says so.",
-      "The scope is agreed in writing before the work starts.",
+      {
+        title: "Get in touch",
+        text: "Message on WhatsApp or email with the startup you work for, its stage of funding, and the kind of help you need.",
+      },
+      {
+        title: "Introduction call",
+        text: "We schedule a call to see if we are a good match.",
+      },
+      {
+        title: "Agree the retainer",
+        text: "If it is a match, we agree a retainer based on the scope of work and the availability you need.",
+      },
+      {
+        title: "Send requests",
+        text: "Once we are working together, send requests by email. Each one is handled within the turnaround agreed at the start.",
+      },
     ],
   },
   experience: {
@@ -75,33 +88,32 @@ export const copy = {
     publicationBefore: "Co-author, with Yair Geva, of Herzog’s ",
     publicationLink: "overview of the October 2023 NVCA model-document updates",
     publicationAfter: ", published 7 December 2023.",
-    barYearPending: "Member of the Israel Bar. Admission year to be added.",
+    barYearPending: "Member of the Israel Bar.",
     barYearKnown: "Member of the Israel Bar, admitted in {year}.",
   },
   contact: {
     title: "Contact",
-    lede: "Email or WhatsApp. Send the document, or a short description of it. Do not send confidential papers until it is agreed that Jael will act.",
+    lede: "Email or WhatsApp with the startup you work for, its stage of funding, and the kind of assistance you are looking for. Please do not send confidential papers until it is agreed that Jael will act.",
     newTab: "opens in a new tab",
-    timezone: "Based in Tel Aviv, on Israel Time. Say if you are writing from another time zone.",
+    timezone: "The work is remote. Say if you are writing from another time zone.",
     noForm: "This page has no form, and the site does not store messages.",
   },
   portrait: {
     alt: "Jael Tahan",
   },
   footer: {
-    disclaimer:
-      "Jael Tahan advises on Israeli law. The contents of this site are general information and not legal advice.",
+    disclaimer: "The contents of this site are general information and not legal advice.",
     privacy: "Privacy",
-    location: "Tel Aviv",
+    location: "Remote",
   },
   privacy: {
     title: "Privacy notice",
     description: "Privacy notice for the Tahan Legal website. A static site, with no stored forms and no analytics cookies.",
     updatedLabel: "Updated",
-    updated: "10 December 2026",
+    updated: "20 December 2026",
     paragraphs: [
       "This notice describes this website only. It is general information about the site, not legal advice.",
-      "The site is published by Jael Tahan, Tel Aviv. The pages are static files hosted on GitHub Pages. There is no account, no mailing list, and no form, because the site does not ask you to type anything into it.",
+      "The site is published by Jael Tahan. The pages are static files hosted on GitHub Pages. There is no account, no mailing list, and no form, because the site does not ask you to type anything into it.",
       "This version does not use advertising trackers and does not set analytics cookies. It does not sell personal data.",
       "Email and WhatsApp are run by their own providers. If you use them, that provider receives what you send, and Jael receives it so she can reply.",
       "GitHub Pages may record technical data, such as an IP address, under GitHub’s own terms. Messages are kept as needed to answer them and, if an engagement follows, for professional record-keeping.",

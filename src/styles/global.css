@@ -412,7 +412,8 @@ main:focus {
   border-bottom: 1px solid var(--line);
 }
 
-.services h3 {
+.services h3,
+.steps h3 {
   font-family: var(--serif);
   font-weight: 500;
   font-size: 1.45rem;
