@@ -8,7 +8,7 @@ export const copy = {
   meta: {
     title: "Tahan Legal — Commercial counsel for high-tech companies",
     description:
-      "Commercial in-house assistance for high-tech companies, on a retainer basis. Jael Tahan manages commercial contracts and makes sure the company's interests are protected. Works in English, Hebrew, and Dutch.",
+      "Outside commercial counsel for high-tech companies, on a retainer. Vendor and customer contracts, and the questions that come up around them. Works in English, Hebrew, and Dutch.",
   },
   nav: {
     services: "Services",
@@ -20,35 +20,35 @@ export const copy = {
   hero: {
     eyebrow: "Tel Aviv · Israel Bar",
     title: "Commercial counsel for high-tech companies.",
-    lede: "Jael Tahan provides commercial in-house assistance to high-tech companies, on a retainer basis. She manages commercial contracts and makes sure the company's interests are protected. It sits between a big firm that bills by the hour and hiring a lawyer full time.",
+    lede: "Outside commercial counsel for high-tech companies, on a retainer. Jael Tahan handles vendor and customer contracts, and the questions that come up around them, so a company gets steady legal support without hiring someone full time.",
     languages: "Works in English, Hebrew, and Dutch.",
   },
   who: {
     title: "Startups and the teams building them.",
     paragraphs: [
-      "She works with founders and technology companies that want ongoing commercial support without hiring a lawyer full time. The work is managing commercial contracts and making sure the company's interests are protected.",
-      "Jael is originally from the Netherlands. She studied Global Law at Tilburg Law School, focused on technological innovation and globalization, then moved to Israel for a master's in International Corporate Law specializing in startup law. While living here she sat the Israeli bar exams in Hebrew, and finished an internship in the high-tech department at Herzog Fox & Neeman, representing startups in corporate and commercial matters. After passing the bar in Hebrew, she returned to the firm as a lawyer and focused on commercial law, including master services agreements, AI terms, reseller agreements, and referral agreements. She later moved in-house to CyberArk and then Palo Alto Networks, supporting technology procurement.",
-      "The work is remote, from Tel Aviv. She is admitted in Israel. The scope is written down before it starts.",
+      "Startups and growing tech companies deal with commercial contracts all the time: a vendor agreement to review, a customer deal to close, a draft that should be checked before it goes out. A retainer gives you one lawyer for that work, with the scope agreed before it starts.",
+      "Jael practised commercial law at Herzog Fox & Neeman, then worked in-house at CyberArk and Palo Alto Networks.",
+      "The work is remote, from Tel Aviv. She is admitted in Israel.",
     ],
   },
   services: {
     title: "What she does",
-    lede: "Commercial in-house assistance, on a retainer basis. Each piece of work is agreed in writing before it starts.",
+    lede: "Three kinds of work, on a retainer.",
     items: [
       {
         id: "vendors",
-        title: "Commercial engagements with vendors",
-        text: "Reviewing and negotiating the contracts a company signs with its vendors, so the terms are clear and the company's interests are protected.",
+        title: "Vendor contracts",
+        text: "Review and negotiation of agreements with suppliers and service providers, so the terms are clear and workable.",
       },
       {
         id: "customers",
-        title: "Customer engagements",
-        text: "Handling customer contracts, from review through negotiation, so deals can close on terms that work for the company.",
+        title: "Customer contracts",
+        text: "Support on customer deals, from the other side's draft through to terms the company can sign.",
       },
       {
         id: "questions",
-        title: "General questions and AI-generated content",
-        text: "A place to bring everyday commercial questions, and to have AI-generated content checked before it is used or sent.",
+        title: "Questions and AI-generated content",
+        text: "A sounding board for everyday commercial questions, and a careful check of AI-generated content before it is relied on or sent.",
       },
     ],
   },
