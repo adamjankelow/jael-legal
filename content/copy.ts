@@ -20,13 +20,13 @@ export const copy = {
   hero: {
     eyebrow: "Tel Aviv · Israel Bar",
     title: "Commercial counsel for high-tech companies.",
-    lede: "Outside commercial counsel for high-tech companies, on a retainer. Jael Tahan handles vendor and customer contracts, and the questions that come up around them, so a company gets steady legal support without hiring someone full time.",
+    lede: "Jael Tahan works on a retainer, handling vendor and customer contracts and the questions that come up around them. A company gets steady commercial support without hiring a lawyer full time.",
     languages: "Works in English, Hebrew, and Dutch.",
   },
   who: {
     title: "Startups and the teams building them.",
     paragraphs: [
-      "Startups and growing tech companies deal with commercial contracts all the time: a vendor agreement to review, a customer deal to close, a draft that should be checked before it goes out. A retainer gives you one lawyer for that work, with the scope agreed before it starts.",
+      "Growing tech companies deal with commercial contracts all the time: a vendor agreement to review, a customer deal to close, a draft that should be checked before it goes out. A retainer gives you one lawyer for that work, with the scope agreed before it starts.",
       "Jael practised commercial law at Herzog Fox & Neeman, then worked in-house at CyberArk and Palo Alto Networks.",
       "The work is remote, from Tel Aviv. She is admitted in Israel.",
     ],
