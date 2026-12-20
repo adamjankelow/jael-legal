@@ -57,7 +57,7 @@ export const copy = {
     steps: [
       {
         title: "Get in touch",
-        text: "Message on WhatsApp or email with the startup you work for, its stage of funding, and the kind of help you need.",
+        text: "Message on WhatsApp or email with the startup you work for and the kind of help you need.",
       },
       {
         title: "Introduction call",
@@ -69,7 +69,7 @@ export const copy = {
       },
       {
         title: "Send requests",
-        text: "Once we are working together, send requests by email. Each one is handled within the turnaround agreed at the start.",
+        text: "Once we are working together, send requests by email. Each one is handled within the turnaround set out in the SLA.",
       },
     ],
   },
@@ -93,7 +93,7 @@ export const copy = {
   },
   contact: {
     title: "Contact",
-    lede: "Email or WhatsApp with the startup you work for, its stage of funding, and the kind of assistance you are looking for. Please do not send confidential papers until it is agreed that Jael will act.",
+    lede: "Email or WhatsApp with the startup you work for and the kind of assistance you are looking for. Please do not send confidential papers until it is agreed that Jael will act.",
     newTab: "opens in a new tab",
     timezone: "The work is remote. Say if you are writing from another time zone.",
     noForm: "This page has no form, and the site does not store messages.",
