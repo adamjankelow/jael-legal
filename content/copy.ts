@@ -8,7 +8,7 @@ export const copy = {
   meta: {
     title: "Tahan Legal — Commercial counsel for high-tech companies",
     description:
-      "Israeli lawyer in Tel Aviv. Her work centres on cybersecurity, AI and technology startups. Works in English, Hebrew, and Dutch.",
+      "Commercial in-house assistance for high-tech companies, on a retainer basis. Jael Tahan manages commercial contracts and makes sure the company's interests are protected. Works in English, Hebrew, and Dutch.",
   },
   nav: {
     services: "Services",
@@ -20,40 +20,35 @@ export const copy = {
   hero: {
     eyebrow: "Tel Aviv · Israel Bar",
     title: "Commercial counsel for high-tech companies.",
-    lede: "Jael Tahan is an Israeli lawyer with six years of legal experience. Her work centres on cybersecurity, AI and technology startups: drafting and negotiating commercial contracts, protecting IP, and acting as legal counsel as companies grow.",
+    lede: "Jael Tahan provides commercial in-house assistance to high-tech companies, on a retainer basis. She manages commercial contracts and makes sure the company's interests are protected. It sits between a big firm that bills by the hour and hiring a lawyer full time.",
     languages: "Works in English, Hebrew, and Dutch.",
   },
   who: {
     title: "Startups and the teams building them.",
     paragraphs: [
-      "She works mainly with founders and technology companies that need contracts drafted or negotiated, intellectual property kept in the company, and a lawyer for the commercial questions that come up as they grow.",
+      "She works with founders and technology companies that want ongoing commercial support without hiring a lawyer full time. The work is managing commercial contracts and making sure the company's interests are protected.",
+      "Jael is originally from the Netherlands. She studied Global Law at Tilburg Law School, focused on technological innovation and globalization, then moved to Israel for a master's in International Corporate Law specializing in startup law. While living here she sat the Israeli bar exams in Hebrew, and finished an internship in the high-tech department at Herzog Fox & Neeman, representing startups in corporate and commercial matters. After passing the bar in Hebrew, she returned to the firm as a lawyer and focused on commercial law, including master services agreements, AI terms, reseller agreements, and referral agreements. She later moved in-house to CyberArk and then Palo Alto Networks, supporting technology procurement.",
       "The work is remote, from Tel Aviv. She is admitted in Israel. The scope is written down before it starts.",
     ],
   },
   services: {
     title: "What she does",
-    lede: "Four kinds of work. Each one is agreed in writing before it starts.",
-    also: "She also reviews contracts for individuals, such as an employment agreement, a freelance or consulting contract, or another personal contract, before signing.",
+    lede: "Commercial in-house assistance, on a retainer basis. Each piece of work is agreed in writing before it starts.",
     items: [
       {
-        id: "counsel",
-        title: "Legal counsel",
-        text: "A part-time seat for a startup that is not hiring a lawyer full time. Commercial contracts, IP questions, and the next draft, read by the person who read the last one. Not round-the-clock cover, and not a full legal department.",
+        id: "vendors",
+        title: "Commercial engagements with vendors",
+        text: "Reviewing and negotiating the contracts a company signs with its vendors, so the terms are clear and the company's interests are protected.",
       },
       {
-        id: "contracts",
-        title: "Contracts and IP",
-        text: "Drafting and negotiation of customer, vendor, SaaS, and partnership agreements, including ownership, licensing, and assignment of intellectual property. Also a review and redline when the other side has sent the paper.",
+        id: "customers",
+        title: "Customer engagements",
+        text: "Handling customer contracts, from review through negotiation, so deals can close on terms that work for the company.",
       },
       {
-        id: "fundraising",
-        title: "Fundraising documents",
-        text: "A reading of a SAFE, a convertible, or other early-round papers, and a plain explanation of what that draft does. Not counsel on a late-stage venture round, and not tax structuring.",
-      },
-      {
-        id: "ai",
-        title: "AI contracts",
-        text: "For companies buying AI tools, or putting AI into their own agreements. Training rights, output ownership, confidentiality, and liability, drafted or marked up in the contract. Not a build of the system, and not a certificate.",
+        id: "questions",
+        title: "General questions and AI-generated content",
+        text: "A place to bring everyday commercial questions, and to have AI-generated content checked before it is used or sent.",
       },
     ],
   },
