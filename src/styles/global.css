@@ -301,14 +301,14 @@ main:focus {
 .portrait {
   margin: 0 auto;
   width: min(16.5rem, 78%);
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 960 / 1663;
   overflow: hidden;
   border: 1px solid var(--line);
   background: #c5ced6;
 }
 
 .portrait-frame {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 960 / 1663;
   background: var(--well);
   border: 1px solid var(--line);
   display: grid;
