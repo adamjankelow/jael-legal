@@ -8,7 +8,7 @@ export const copy = {
   meta: {
     title: "Tahan Legal — Commercial counsel for high-tech companies",
     description:
-      "Outside commercial counsel for high-tech companies, on a retainer. Vendor and customer contracts, and the questions that come up around them. Works in English, Hebrew, and Dutch.",
+      "Outside commercial counsel for high-tech companies, on a monthly retainer or for scoped projects. Vendor and customer contracts, and the questions that come up around them. Works in English, Hebrew, and Dutch.",
   },
   nav: {
     services: "Services",
@@ -20,20 +20,20 @@ export const copy = {
   hero: {
     eyebrow: "Remote · Israel Bar",
     title: "Commercial counsel for high-tech companies.",
-    lede: "Jael Tahan works on a retainer, handling vendor and customer contracts and the questions that come up around them. A company gets steady commercial support without hiring a lawyer full time.",
+    lede: "Jael Tahan works on a monthly retainer or for scoped projects, handling vendor and customer contracts and the questions that come up around them. A company gets steady commercial support without hiring a lawyer full time.",
     languages: "Works in English, Hebrew, and Dutch.",
   },
   who: {
     title: "Startups and the teams building them.",
     paragraphs: [
-      "Growing tech companies deal with commercial contracts all the time: a vendor agreement to review, a customer deal to close, a draft that should be checked before it goes out. A retainer gives you one lawyer for that work, with the scope agreed before it starts.",
+      "Growing tech companies deal with commercial contracts all the time: a vendor agreement to review, a customer deal to close, a draft that should be checked before it goes out. She works mainly on a monthly retainer, and also for scoped projects, with the scope agreed before the work starts.",
       "Jael practised commercial law at Herzog Fox & Neeman, then worked in-house at CyberArk and Palo Alto Networks.",
       "The work is remote. She is admitted in Israel.",
     ],
   },
   services: {
     title: "What she does",
-    lede: "Three kinds of work, on a retainer.",
+    lede: "Three kinds of work, on a monthly retainer or for scoped projects.",
     items: [
       {
         id: "vendors",
@@ -54,7 +54,7 @@ export const copy = {
   },
   how: {
     title: "How it works",
-    lede: "The monthly retainer is based on scope and expected monthly hours, agreed before work starts, and turnaround follows the SLA set for that retainer.",
+    lede: "A monthly retainer is based on scope and expected monthly hours, agreed before work starts, and turnaround follows the SLA set for that retainer. Scoped projects are agreed the same way, based on the work.",
     steps: [
       {
         title: "Get in touch",
@@ -65,12 +65,12 @@ export const copy = {
         text: "We schedule a call to see if we are a good match.",
       },
       {
-        title: "Agree the retainer",
-        text: "If it is a match, we agree a retainer based on the scope of work and the availability you need.",
+        title: "Agree the work",
+        text: "If it is a match, we agree a monthly retainer or a scoped arrangement, based on the work and the availability you need.",
       },
       {
         title: "Send requests",
-        text: "Once we are working together, send requests by email. Each one is handled within the turnaround set out in the SLA.",
+        text: "Once we are working together, send requests by email. Ongoing retainer requests are handled within the turnaround set out in the SLA.",
       },
     ],
   },
