@@ -38,12 +38,12 @@ export const copy = {
       {
         id: "vendors",
         title: "Vendor contracts",
-        text: "Review and negotiation of agreements with suppliers and service providers, so the terms are clear and workable. This includes MSAs, statements of work, order forms, SaaS agreements, NDAs, and DPAs where they are part of a commercial deal.",
+        text: "Review and negotiation of agreements with suppliers and service providers, so the terms are clear and workable. This includes MSAs, statements of work, order forms, SaaS agreements, NDAs, AI addendums, referral agreements, reseller agreements, and DPAs where they are part of a commercial deal.",
       },
       {
         id: "customers",
         title: "Customer contracts",
-        text: "Support on customer deals, from the other side's draft through to terms the company can sign. This includes MSAs, SaaS terms, order forms, statements of work, NDAs, and DPAs.",
+        text: "Support on customer deals, from the other side's draft through to terms the company can sign. This includes MSAs, SaaS terms, EULAs, order forms, statements of work, PSAs, consultant agreements, NDAs, and DPAs.",
       },
       {
         id: "questions",
