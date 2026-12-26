@@ -30,14 +30,19 @@ const ld = JSON.stringify({
   sameAs: [facts.linkedin],
   description: copy.meta.description,
 }).replace(/</g, "\\u003c");
+
+const serviceIcons = {
+  vendors: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3.75h7.2L19.25 9v11.25H7A1.25 1.25 0 0 1 5.75 19V5A1.25 1.25 0 0 1 7 3.75Z" stroke="currentColor" stroke-width="1.6"/><path d="M14.1 3.9V9h5" stroke="currentColor" stroke-width="1.6"/><path d="M8.6 13h6.8M8.6 16.2h4.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+  customers: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.2 11.2a2.7 2.7 0 1 0 0-5.4 2.7 2.7 0 0 0 0 5.4Z" stroke="currentColor" stroke-width="1.6"/><path d="M15.8 12.4a2.35 2.35 0 1 0 0-4.7 2.35 2.35 0 0 0 0 4.7Z" stroke="currentColor" stroke-width="1.6"/><path d="M3.9 18.4c.5-2.5 2.4-3.9 4.3-3.9s3.8 1.4 4.3 3.9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M13.4 18.4c.35-1.7 1.55-2.75 3-2.75 1.4 0 2.55.95 3 2.55" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`,
+  questions: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.4 16.7 4.2 20l3.5-1.15A8.2 8.2 0 1 0 5.4 16.7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.4 10.15c.2-1.15 1.15-1.9 2.4-1.9 1.3 0 2.3.8 2.3 1.95 0 1.45-1.55 1.7-2.05 2.55" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="11.85" cy="15.35" r="0.85" fill="currentColor"/></svg>`,
+} as const;
 ---
 
 <Base title={copy.meta.title} description={copy.meta.description}>
   <section class="hero wrap">
     <div class="hero-copy">
       <p class="eyebrow">{copy.hero.eyebrow}</p>
-      <h1>{copy.hero.title}</h1>
-      <hr class="rule" />
+      <h1 set:html={copy.hero.title.replace("high-tech", '<span class="nowrap">high-tech</span>')} />
       <p class="lede">{copy.hero.lede}</p>
       <p class="quiet">{copy.hero.languages}</p>
       <div class="cta-pair">
@@ -51,10 +56,12 @@ const ld = JSON.stringify({
     <Portrait alt={copy.portrait.alt} />
   </section>
 
-  <section class="section wrap split" id="about" aria-labelledby="about-title">
-    <h2 id="about-title">{copy.who.title}</h2>
-    <div class="prose">
-      {copy.who.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+  <section class="section band" id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <h2 id="about-title">{copy.who.title}</h2>
+      <div class="prose">
+        {copy.who.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
     </div>
   </section>
 
@@ -63,30 +70,36 @@ const ld = JSON.stringify({
     <p class="section-intro">{copy.services.lede}</p>
     <ol class="services">
       {
-        copy.services.items.map((item, index) => (
-          <li id={item.id}>
-            <span class="index">{String(index + 1).padStart(2, "0")}</span>
-            <h3>{item.title}</h3>
-            <p>{item.text}</p>
+        copy.services.items.map((item) => (
+          <li class="service-card" id={item.id}>
+            <span class="service-icon" set:html={serviceIcons[item.id]} />
+            <div>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </div>
           </li>
         ))
       }
     </ol>
   </section>
 
-  <section class="section wrap" id="how" aria-labelledby="how-title">
-    <h2 id="how-title">{copy.how.title}</h2>
-    <ol class="steps">
-      {
-        copy.how.steps.map((step, index) => (
-          <li>
-            <span class="index">{String(index + 1).padStart(2, "0")}</span>
-            <h3>{step.title}</h3>
-            <p>{step.text}</p>
-          </li>
-        ))
-      }
-    </ol>
+  <section class="section band" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">{copy.how.title}</h2>
+      <ol class="steps">
+        {
+          copy.how.steps.map((step, index) => (
+            <li class="step-card">
+              <span class="step-number">{index + 1}</span>
+              <div>
+                <h3>{step.title}</h3>
+                <p>{step.text}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
   </section>
 
   <section class="section wrap" id="experience" aria-labelledby="experience-title">
@@ -136,23 +149,25 @@ const ld = JSON.stringify({
   </section>
 
   <section class="section wrap" id="contact" aria-labelledby="contact-title">
-    <h2 id="contact-title">{copy.contact.title}</h2>
-    <p class="section-intro">{copy.contact.lede}</p>
-    <div class="contact-pair">
-      <a href={links.mailto}>
-        <span class="channel-label">{copy.nav.email}</span>
-        <span class="channel-detail">{links.email}</span>
-      </a>
-      <a href={links.whatsappHref} rel="noopener noreferrer" target="_blank">
-        <span class="channel-label">{copy.nav.whatsapp}</span>
-        <span class="channel-detail">
-          {links.whatsappDisplay}
-          <span class="visually-hidden"> ({copy.contact.newTab})</span>
-        </span>
-      </a>
+    <div class="contact-card">
+      <h2 id="contact-title">{copy.contact.title}</h2>
+      <p class="section-intro">{copy.contact.lede}</p>
+      <div class="contact-actions">
+        <a href={links.mailto}>
+          <span class="channel-label">{copy.nav.email}</span>
+          <span class="channel-detail">{links.email}</span>
+        </a>
+        <a href={links.whatsappHref} rel="noopener noreferrer" target="_blank">
+          <span class="channel-label">{copy.nav.whatsapp}</span>
+          <span class="channel-detail">
+            {links.whatsappDisplay}
+            <span class="visually-hidden"> ({copy.contact.newTab})</span>
+          </span>
+        </a>
+      </div>
+      <p class="aside">{copy.contact.timezone}</p>
+      <p class="aside">{copy.contact.noForm}</p>
     </div>
-    <p class="aside">{copy.contact.timezone}</p>
-    <p class="aside">{copy.contact.noForm}</p>
   </section>
   <script type="application/ld+json" set:html={ld} />
 </Base>
