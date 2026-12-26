@@ -3,7 +3,7 @@
  * Public sentences live in content/copy.ts.
  *
  * TODO: confirm the Israel Bar admission year. null keeps the placeholder line.
- * The portrait is public/portrait.jpg, cropped from a photograph Jael supplied.
+ * The portrait is public/portrait.jpg, supplied by Jael.
  */
 
 export type YearMonth = { y: number; m: number };
@@ -27,13 +27,6 @@ export const facts = {
   portraitSrc: "/portrait.jpg",
   /** Starter notes and the privacy notice share this date. */
   published: "2026-11-06",
-  publication: {
-    url: "https://herzoglaw.co.il/en/news-and-insights/overview-of-nvca-documents-updates-october-2023/",
-    /** The note covers the October 2023 NVCA updates and was published on this date. */
-    published: "2023-12-07",
-    coauthor: "Yair Geva",
-    org: "Herzog",
-  },
   timeline: [
     { id: "pan", start: { y: 2026, m: 2 }, end: null, org: "Palo Alto Networks" },
     { id: "cyberark", start: { y: 2025, m: 6 }, end: { y: 2026, m: 2 }, org: "CyberArk" },

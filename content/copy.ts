@@ -38,12 +38,12 @@ export const copy = {
       {
         id: "vendors",
         title: "Vendor contracts",
-        text: "Review and negotiation of agreements with suppliers and service providers, so the terms are clear and workable.",
+        text: "Review and negotiation of agreements with suppliers and service providers, so the terms are clear and workable. This includes MSAs, statements of work, order forms, SaaS agreements, NDAs, and DPAs where they are part of a commercial deal.",
       },
       {
         id: "customers",
         title: "Customer contracts",
-        text: "Support on customer deals, from the other side's draft through to terms the company can sign.",
+        text: "Support on customer deals, from the other side's draft through to terms the company can sign. This includes MSAs, SaaS terms, order forms, statements of work, NDAs, and DPAs.",
       },
       {
         id: "questions",
@@ -54,6 +54,7 @@ export const copy = {
   },
   how: {
     title: "How it works",
+    lede: "The monthly retainer is based on scope and expected monthly hours, agreed before work starts, and turnaround follows the SLA set for that retainer.",
     steps: [
       {
         title: "Get in touch",
@@ -84,10 +85,7 @@ export const copy = {
     },
     present: "present",
     educationTitle: "Education",
-    writingTitle: "A public note",
-    publicationBefore: "Co-author, with Yair Geva, of Herzog’s ",
-    publicationLink: "overview of the October 2023 NVCA model-document updates",
-    publicationAfter: ", published 7 December 2023.",
+    linkedin: "LinkedIn",
     barYearPending: "Member of the Israel Bar.",
     barYearKnown: "Member of the Israel Bar, admitted in {year}.",
   },

@@ -86,6 +86,7 @@ const serviceIcons = {
   <section class="section band" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <h2 id="how-title">{copy.how.title}</h2>
+      <p class="section-intro">{copy.how.lede}</p>
       <ol class="steps">
         {
           copy.how.steps.map((step, index) => (
@@ -131,21 +132,13 @@ const serviceIcons = {
         ))
       }
     </ol>
-    <h3 class="subhead">{copy.experience.writingTitle}</h3>
+    <p class="bar-line">{barLine}</p>
     <p class="note">
-      {copy.experience.publicationBefore}
-      <a href={facts.publication.url} rel="noopener noreferrer" target="_blank">
-        {copy.experience.publicationLink}
-        <span class="visually-hidden"> ({copy.contact.newTab})</span>
-      </a>
-      {copy.experience.publicationAfter}
-      {" "}
       <a href={facts.linkedin} rel="me noopener noreferrer" target="_blank">
-        LinkedIn
+        {copy.experience.linkedin}
         <span class="visually-hidden"> ({copy.contact.newTab})</span>
       </a>
     </p>
-    <p class="bar-line">{barLine}</p>
   </section>
 
   <section class="section wrap" id="contact" aria-labelledby="contact-title">

@@ -323,16 +323,16 @@ main:focus {
 .portrait {
   margin: 0 auto;
   width: min(18.25rem, 82%);
-  aspect-ratio: 960 / 1663;
+  aspect-ratio: 720 / 1280;
   overflow: hidden;
   border-radius: 1.35rem;
   border: 1px solid var(--line);
-  background: #c5ced6;
+  background: #8b9582;
   box-shadow: var(--shadow);
 }
 
 .portrait-frame {
-  aspect-ratio: 960 / 1663;
+  aspect-ratio: 720 / 1280;
   background: var(--well);
   border: 1px solid var(--line);
   border-radius: 1.35rem;
@@ -421,6 +421,7 @@ main:focus {
 
 .service-card {
   display: grid;
+  align-content: start;
   gap: 0.85rem;
   padding: 1.3rem 1.25rem 1.35rem;
   transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
@@ -539,6 +540,9 @@ main:focus {
 }
 
 .note a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--accent);
   font-weight: 650;
   text-underline-offset: 0.18em;
@@ -716,7 +720,7 @@ main:focus {
   }
 
   .services h3 {
-    min-height: 2.5em;
+    min-height: 2.6em;
   }
 
   .steps {
