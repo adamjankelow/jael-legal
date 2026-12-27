@@ -20,7 +20,7 @@ export const copy = {
   hero: {
     eyebrow: "Remote · Israel Bar",
     title: "Commercial counsel for high-tech companies.",
-    lede: "Jael Tahan works on a monthly retainer or for scoped projects, handling vendor and customer contracts and the questions that come up around them. This sits between big law and hiring a lawyer full time, for companies that need the legal help.",
+    lede: "Jael Tahan works on a monthly retainer or for scoped projects, handling vendor and customer contracts and the questions that come up around them. Tahan Legal sits between big law and hiring a lawyer full time, for companies that need the legal help.",
     languages: "Works in English, Hebrew, and Dutch.",
   },
   who: {
