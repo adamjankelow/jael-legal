@@ -12,7 +12,7 @@ interface Props {
 }
 
 const { title, description, path = "", indexable = true } = Astro.props;
-const origin = Astro.site ?? new URL("https://adamjankelow.github.io");
+const origin = Astro.site ?? new URL("https://tahanlegal.com");
 const canonical = new URL(withBase(path), origin).href;
 const home = withBase();
 const year = "2026";
