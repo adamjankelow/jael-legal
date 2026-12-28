@@ -2,7 +2,7 @@
 
 A single-page site for Jael Tahan, an Israeli commercial lawyer. Static files only: no backend, no database, no stored form.
 
-The public URL is [https://adamjankelow.github.io/jael-legal/](https://adamjankelow.github.io/jael-legal/).
+The public URL is [https://tahanlegal.com/](https://tahanlegal.com/).
 
 ## Run locally
 
@@ -13,7 +13,11 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:4321/jael-legal/](http://localhost:4321/jael-legal/). The dev server uses the same project-page base path as production.
+Open [http://localhost:4321/](http://localhost:4321/). Optional overrides for a legacy project-page preview:
+
+```bash
+SITE_URL=https://adamjankelow.github.io BASE_PATH=/jael-legal npm run dev
+```
 
 ```bash
 npm run check
@@ -41,11 +45,7 @@ Old `/en/`, `/he/`, and `/nl/` addresses redirect to the front page.
 
 **Settings → Pages → Build and deployment → Source: GitHub Actions.**
 
-That setting is already on for this repository. The live site is the previous version until this branch is merged.
-
-## Custom domain later
-
-In the workflow build step, set `SITE_URL` to `https://your-domain` and `BASE_PATH` to `/`. Add `public/CNAME` with the domain, then set the custom domain under Settings → Pages. `astro.config.mjs` reads both variables. The defaults match the project page above.
+Set **Custom domain** to `tahanlegal.com` (DNS: apex A records `185.199.108.153`–`185.199.111.153`, `www` CNAME to `adamjankelow.github.io`). The workflow sets `SITE_URL=https://tahanlegal.com` and `BASE_PATH=/`. `public/CNAME` ships with each deploy so GitHub keeps the domain mapping.
 
 ## What the site does not say
 

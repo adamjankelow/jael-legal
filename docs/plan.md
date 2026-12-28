@@ -58,7 +58,7 @@ Cum laude on the LL.M. was only a LinkedIn snippet in the research plan. It is n
 - Israel Bar admission year (`content/facts.ts`, `barAdmissionYear`).
 - Palo Alto Networks outside-work clearance, conflicts, and whether the current employer stays in the public bio.
 - A commissioned portrait. The hero is a monogram until `portraitSrc` is set. No generated headshot.
-- Domain. The build defaults to `https://adamjankelow.github.io/jael-legal/`. A custom domain is a `BASE_PATH=/` change. See the README.
+- Domain. Production is `https://tahanlegal.com/` (`BASE_PATH=/`). See the README for DNS and Pages settings.
 - Public email is office.tahanlegal@gmail.com and WhatsApp is +972 58-770-6324, in `content/contact.ts`. There is no scheduler.
 - Confirm cum laude before anyone adds it.
 - Do not add talent-acquisition claims unless she confirms them.

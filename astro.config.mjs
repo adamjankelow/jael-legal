@@ -2,17 +2,18 @@ import { defineConfig } from "astro/config";
 import tailwindcss from "@tailwindcss/vite";
 
 /**
- * GitHub project page: https://adamjankelow.github.io/jael-legal/
+ * Production (custom domain): https://tahanlegal.com/
+ *   SITE_URL=https://tahanlegal.com
+ *   BASE_PATH=/
+ *
+ * Legacy GitHub project page:
  *   SITE_URL=https://adamjankelow.github.io
  *   BASE_PATH=/jael-legal
  *
- * Custom domain at the root (later):
- *   SITE_URL=https://example.com
- *   BASE_PATH=/
- * and a CNAME file in public/. See README.
+ * `public/CNAME` is included in the build output for GitHub Pages.
  */
-const site = process.env.SITE_URL ?? "https://adamjankelow.github.io";
-const rawBase = process.env.BASE_PATH ?? "/jael-legal";
+const site = process.env.SITE_URL ?? "https://tahanlegal.com";
+const rawBase = process.env.BASE_PATH ?? "/";
 const base = rawBase === "/" ? "/" : `/${rawBase.replace(/^\/|\/$/g, "")}`;
 
 export default defineConfig({
