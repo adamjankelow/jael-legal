@@ -33,7 +33,7 @@ export const copy = {
   },
   services: {
     title: "What she does",
-    lede: "Three kinds of work, on a monthly retainer or for scoped projects.",
+    lede: "Available on a monthly retainer or for scoped projects.",
     items: [
       {
         id: "vendors",
@@ -44,6 +44,11 @@ export const copy = {
         id: "customers",
         title: "Customer contracts",
         text: "Support on customer deals, from the other side's draft through to terms the company can sign. This includes MSAs, SaaS terms, EULAs, order forms, statements of work, PSAs, consultant agreements, NDAs, and DPAs.",
+      },
+      {
+        id: "templates",
+        title: "Contract templates",
+        text: "Templates your team can reuse, either provided ready to use or drafted for the way your company does business.",
       },
       {
         id: "questions",

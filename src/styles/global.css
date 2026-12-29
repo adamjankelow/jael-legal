@@ -639,18 +639,12 @@ main:focus {
   }
 
   .services {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    column-gap: 2.25rem;
-    border-bottom: 1px solid var(--line);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2.75rem;
   }
 
   .service-card {
     padding-inline-end: 0.4rem;
-    border-bottom: 0;
-  }
-
-  .services h3 {
-    min-height: 2.6em;
   }
 
   .steps {
@@ -668,6 +662,13 @@ main:focus {
   .contact-actions {
     grid-template-columns: 1fr 1fr;
     column-gap: 2.5rem;
+  }
+}
+
+/* Keep paired service titles the same height when the longer heading wraps. */
+@media (min-width: 720px) and (max-width: 979px) {
+  .services h3 {
+    min-height: 2.6em;
   }
 }
 
