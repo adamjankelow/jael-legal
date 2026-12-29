@@ -14,8 +14,8 @@
     "lint:copy": "node scripts/lint-copy.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/fraunces": "^6.0.0",
-    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource-variable/source-sans-3": "^6.0.1",
+    "@fontsource/libre-caslon-text": "^6.0.0",
     "astro": "^5.15.0"
   },
   "devDependencies": {

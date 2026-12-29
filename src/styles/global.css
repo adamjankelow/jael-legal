@@ -1,7 +1,8 @@
 @import "tailwindcss";
-@import "@fontsource-variable/fraunces/wght.css";
-@import "@fontsource-variable/fraunces/wght-italic.css";
-@import "@fontsource-variable/manrope/wght.css";
+@import "@fontsource/libre-caslon-text/400.css";
+@import "@fontsource/libre-caslon-text/400-italic.css";
+@import "@fontsource/libre-caslon-text/500.css";
+@import "@fontsource-variable/source-sans-3/wght.css";
 
 :root {
   color-scheme: only light;
@@ -15,8 +16,8 @@
   --sage: #6d8b78;
   --well: #e4eee6;
   --well-strong: #d5e4d8;
-  --serif: "Fraunces Variable", "Iowan Old Style", Palatino, serif;
-  --sans: "Manrope Variable", "Avenir Next", "Segoe UI", sans-serif;
+  --serif: "Libre Caslon Text", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+  --sans: "Source Sans 3 Variable", "Source Sans 3", "Segoe UI", sans-serif;
   --header: 4.5rem;
   --radius: 0.2rem;
 }
@@ -37,7 +38,7 @@ body {
   color: var(--ink);
   font-family: var(--sans);
   font-size: 1.0625rem;
-  line-height: 1.65;
+  line-height: 1.6;
   text-rendering: optimizeLegibility;
 }
 
@@ -143,11 +144,11 @@ img {
   grid-area: brand;
   justify-self: start;
   font-family: var(--serif);
-  font-size: 1.28rem;
-  font-weight: 560;
-  letter-spacing: -0.03em;
+  font-size: 1.32rem;
+  font-weight: 500;
+  letter-spacing: 0;
   text-decoration: none;
-  line-height: 1;
+  line-height: 1.1;
   color: var(--accent-deep);
 }
 
@@ -167,8 +168,8 @@ img {
   padding-inline: 0.4rem;
   text-decoration: none;
   color: var(--mute);
-  font-size: 0.88rem;
-  font-weight: 560;
+  font-size: 0.95rem;
+  font-weight: 500;
   white-space: nowrap;
   transition: color 160ms ease;
 }
@@ -196,8 +197,8 @@ img {
   text-decoration: none;
   border: 1px solid var(--accent);
   border-radius: var(--radius);
-  font-size: 0.98rem;
-  font-weight: 650;
+  font-size: 1rem;
+  font-weight: 600;
   line-height: 1.2;
   transition: background-color 180ms ease, border-color 180ms ease;
 }
@@ -258,9 +259,9 @@ main:focus {
 .eyebrow {
   margin: 0 0 0.85rem;
   color: var(--accent);
-  font-size: 0.78rem;
-  font-weight: 650;
-  letter-spacing: 0.14em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
@@ -269,12 +270,12 @@ main:focus {
 }
 
 .hero h1 {
-  max-width: 13.6em;
+  max-width: 14.2em;
   font-family: var(--serif);
-  font-weight: 540;
-  font-size: clamp(2.45rem, 6.6vw, 4.15rem);
-  letter-spacing: -0.04em;
-  line-height: 1.04;
+  font-weight: 400;
+  font-size: clamp(2.35rem, 6.2vw, 3.85rem);
+  letter-spacing: 0;
+  line-height: 1.14;
   color: var(--accent-deep);
 }
 
@@ -313,7 +314,7 @@ main:focus {
 .portrait-mark {
   font-family: var(--serif);
   font-style: italic;
-  font-weight: 500;
+  font-weight: 400;
   font-size: 3.25rem;
   color: var(--accent);
   line-height: 1;
@@ -335,10 +336,10 @@ main:focus {
 .section h2,
 .block-title {
   font-family: var(--serif);
-  font-weight: 540;
-  font-size: clamp(1.85rem, 3.2vw, 2.45rem);
-  letter-spacing: -0.03em;
-  line-height: 1.12;
+  font-weight: 400;
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
+  letter-spacing: 0;
+  line-height: 1.2;
   color: var(--accent-deep);
 }
 
@@ -392,10 +393,10 @@ main:focus {
 .services h3,
 .steps h3 {
   font-family: var(--serif);
-  font-weight: 540;
-  font-size: 1.38rem;
-  letter-spacing: -0.025em;
-  line-height: 1.2;
+  font-weight: 500;
+  font-size: 1.34rem;
+  letter-spacing: 0;
+  line-height: 1.28;
   color: var(--accent-deep);
 }
 
@@ -422,8 +423,8 @@ main:focus {
 
 .step-number {
   font-family: var(--serif);
-  font-size: 1.15rem;
-  font-weight: 540;
+  font-size: 1.2rem;
+  font-weight: 500;
   line-height: 1.3;
   color: var(--accent);
 }
@@ -446,14 +447,15 @@ main:focus {
 
 .when {
   color: var(--mute);
-  font-size: 0.92rem;
+  font-size: 0.95rem;
   font-weight: 600;
 }
 
 .role {
   font-family: var(--serif);
   font-size: 1.22rem;
-  line-height: 1.3;
+  font-weight: 400;
+  line-height: 1.35;
   color: var(--accent-deep);
 }
 
@@ -464,9 +466,9 @@ main:focus {
 .subhead {
   margin-top: 2.15rem;
   font-family: var(--serif);
-  font-weight: 540;
+  font-weight: 400;
   font-size: 1.4rem;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
   color: var(--accent-deep);
 }
 
@@ -480,7 +482,7 @@ main:focus {
   align-items: center;
   min-height: 44px;
   color: var(--accent);
-  font-weight: 650;
+  font-weight: 600;
   text-underline-offset: 0.18em;
 }
 
@@ -519,7 +521,8 @@ main:focus {
 .channel-label {
   font-family: var(--serif);
   font-size: 1.35rem;
-  line-height: 1.2;
+  font-weight: 400;
+  line-height: 1.25;
 }
 
 .channel-detail {
@@ -541,8 +544,8 @@ main:focus {
 .footer-name {
   font-family: var(--serif);
   font-size: 1.45rem;
-  font-weight: 540;
-  letter-spacing: -0.02em;
+  font-weight: 500;
+  letter-spacing: 0;
   color: var(--accent-deep);
 }
 
@@ -572,7 +575,7 @@ main:focus {
   align-items: center;
   min-height: 44px;
   color: var(--ink);
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .privacy {
@@ -581,10 +584,10 @@ main:focus {
 
 .privacy h1 {
   font-family: var(--serif);
-  font-weight: 540;
-  font-size: clamp(2.2rem, 5vw, 3.25rem);
-  letter-spacing: -0.03em;
-  line-height: 1.05;
+  font-weight: 400;
+  font-size: clamp(2.15rem, 5vw, 3.05rem);
+  letter-spacing: 0;
+  line-height: 1.16;
   color: var(--accent-deep);
 }
 
@@ -602,12 +605,12 @@ main:focus {
 }
 
 .page-head h1 {
-  max-width: 14ch;
+  max-width: 16ch;
   font-family: var(--serif);
-  font-weight: 540;
-  font-size: clamp(2.4rem, 6vw, 3.6rem);
-  letter-spacing: -0.03em;
-  line-height: 1.02;
+  font-weight: 400;
+  font-size: clamp(2.3rem, 5.6vw, 3.35rem);
+  letter-spacing: 0;
+  line-height: 1.14;
   color: var(--accent-deep);
 }
 
@@ -617,7 +620,7 @@ main:focus {
 
 .page-head a {
   color: var(--accent);
-  font-weight: 650;
+  font-weight: 600;
 }
 
 @media (min-width: 720px) {
@@ -689,7 +692,7 @@ main:focus {
 
   .site-nav a {
     padding-inline: 0.55rem;
-    font-size: 0.95rem;
+    font-size: 1rem;
   }
 
   [id] {

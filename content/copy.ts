@@ -24,7 +24,7 @@ export const copy = {
     languages: "Works in English, Hebrew, and Dutch.",
   },
   who: {
-    title: "Startups and the teams building them.",
+    title: "No two startups need the same legal support.",
     paragraphs: [
       "Growing tech companies deal with commercial contracts all the time: a vendor agreement to review, a customer deal to close, a draft that should be checked before it goes out. She works mainly on a monthly retainer, and also for scoped projects, with the scope agreed before the work starts.",
       "Jael practised commercial law at Herzog Fox & Neeman, then worked in-house at CyberArk and Palo Alto Networks.",
